@@ -39,7 +39,7 @@
           '*போன்:* ' + phone + '\n' +
           (notes ? '*குறிப்புகள்:* ' + notes + '\n' : '') +
           '\n_Neem Web Studio இந்தியா வெப்சைட்டிலிருந்து அனுப்பப்பட்டது_'
-        : '*Free Sample Website Request - Neem Web Studio (Chennai)*\n\n' +
+        : '*Free Sample Website Request - Neem Web Studio*\n\n' +
           '*Name:* ' + name + '\n' +
           '*Clinic / Salon:* ' + business + '\n' +
           '*Business type:* ' + (type || 'Not specified') + '\n' +

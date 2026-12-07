@@ -1,2 +1,2 @@
 # neem-web-studio
-Neem Web Studio - websites for Chennai clinics and salons
+Neem Web Studio - websites for clinics and salons
